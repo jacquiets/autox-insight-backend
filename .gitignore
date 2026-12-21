@@ -147,3 +147,22 @@ cython_debug/
 # OS metadata
 .DS_Store
 Thumbs.db
+
+
+# Security & local exclusions (audit sync)
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.ppk
+*.kdbx
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+credentials.json
+secrets.toml
